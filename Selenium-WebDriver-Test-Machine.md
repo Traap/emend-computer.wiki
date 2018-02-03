@@ -14,9 +14,9 @@
 - gem install bundle
 ## Terminal Emulator
 - https://github.com/mintty/wsltty/releases/download/1.8.3.2/wsltty-1.8.3.2-install.exe
-## Take snapshot
+## Take Snapshot
 - Take a snapshot from VMware.
-### Shapshot management
+### Shapshot Management
 - Restore your snapshot periodically.
 - Apply operating system updates.
 - Take another snapshot.
