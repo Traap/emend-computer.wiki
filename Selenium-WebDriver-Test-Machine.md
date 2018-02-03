@@ -17,11 +17,13 @@
 # Take snapshot
 - Take a shapshot from VMware.
 # Install [emend](http://GitHub.com/Traap/emend/)
-- cd $HOME \
+- Create bash shell
+```bash
+$ cd $HOME \
      && git clone http://github.com/Traap/emend.git \
             && cd emend \
             && bundle install \
             && bundle exec rake \
             && bundle exec rake install
             && emend --verbose
-
+```
