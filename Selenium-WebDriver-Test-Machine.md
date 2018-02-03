@@ -15,7 +15,12 @@
 ## Terminal Emulator
 - https://github.com/mintty/wsltty/releases/download/1.8.3.2/wsltty-1.8.3.2-install.exe
 ## Take snapshot
-- Take a shapshot from VMware.
+- Take a snapshot from VMware.
+### Shapshot management
+- Restore your snapshot periodically.
+- Apply operating system updates.
+- Take another snapshot.
+- Emend your computer again.
 ## Install [emend](http://GitHub.com/Traap/emend/)
 - Create bash shell
 ```bash
