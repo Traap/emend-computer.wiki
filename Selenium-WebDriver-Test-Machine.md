@@ -1,0 +1,27 @@
+# VMware Workstation or VMware Fusion
+- Create minimal virtual machine from Windows 10 ISO
+- Install VMware tools
+# Windows Installation
+- Install Windows 10 and apply all updates.
+- Turn on Developer mode from System Settings and reboot.
+# Enable Windows Subsystem for Linux
+- Enable Windows Subsystem for Linux from Control panel and reboot.
+- Install Ubuntu from http://aka.ms/wslusers.
+- Create Linux user and password
+# Updates to Ubuntu
+- sudo apt-get update
+- sudo apt-get -y install ruby
+- gem install bundle
+# Terminal Emulator
+- https://github.com/mintty/wsltty/releases/download/1.8.3.2/wsltty-1.8.3.2-install.exe
+# Take snapshot
+- Take a shapshot from VMware.
+# Install [emend](http://GitHub.com/Traap/emend/)
+- cd $HOME \
+     && git clone http://github.com/Traap/emend.git \
+            && cd emend \
+            && bundle install \
+            && bundle exec rake \
+            && bundle exec rake install
+            && emend --verbose
+
