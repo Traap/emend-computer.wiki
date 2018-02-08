@@ -36,6 +36,6 @@ $ cd $HOME \
 - Create bash shell
 ```bash
 cd $HOME
-   && git clone http://github.com/Traap/emend.git
+   && git clone http://github.com/Traap/emend-computer.git
    && cd emend-computer
-   && emend --verbose --nodryrun -bundle=w10-selenium-webdriver-machine
+   && emend --verbose --nodryrun -bundle=-selenium-webdriver-machine
