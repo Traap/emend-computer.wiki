@@ -38,4 +38,4 @@ $ cd $HOME \
 cd $HOME
    && git clone http://github.com/Traap/emend-computer.git
    && cd emend-computer
-   && emend --verbose --nodryrun -bundle=-selenium-webdriver-machine
+   && emend --verbose --nodryrun --bundle=selenium-webdriver-machine
