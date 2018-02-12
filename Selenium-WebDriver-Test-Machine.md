@@ -30,7 +30,7 @@ $ cd $HOME \
             && bundle install \
             && bundle exec rake \
             && bundle exec rake install
-            && emend --verbose
+            && emend --version
 ```
 ## Use emend to finish setting up a Selenium WebDriver Test Machine
 - Create bash shell
